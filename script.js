@@ -15,7 +15,7 @@ const TIME_SOURCES = [                            // server waktu WIB (UTC+7)
 const RESYNC_MS = 300000;
 const VIDEO_SRC = "";                  // Tahap 5: URL/nama file video lokal; kosong jika memakai embed
 const VIDEO_EMBED = "https://streamable.com/e/q2fpn9"; // URL embed video Streamable
-const MSG6 = "Terima kasih sudah hadir dan mengisi hari-hariku dengan tawa. Tak ada kata yang cukup untuk menggambarkan betapa berartinya dirimu bagiku. Aku mencintaimu, hari ini dan seterusnya."; // Tahap 6 (usahakan ≤ 220 huruf)
+const MSG6 = "happy birthdayyy!! panjang umur, sehat selalu, bahagia terus yaa. semoga semua yang kamu pengenin bisa tercapai rezekinya makin lancar. jangan lupa nikmatin hari ini jangan kebanyakan mikirin hal yang bikin pusing wkwk. semoga banyak hal seru yang nunggu kamu ke depannya!!"; // Tahap 6
 const MSG7 = "Terima kasih sudah menjadi alasan di balik begitu banyak senyumku. Semoga setiap harimu dipenuhi cinta, tawa, dan semua hal indah yang kamu pantas dapatkan."; // Tahap 7
 const GALLERY = [                 // Tahap 4: foto kenangan dari Imgbb
   {src:"https://i.ibb.co.com/gZkvKYR9/Whats-App-Image-2026-12-22-at-16-51-52.jpg",cap:"Senyummu, favoritku",desc:"Di antara banyak hal indah hari itu, senyummu tetap jadi yang paling aku ingat."},
@@ -482,7 +482,7 @@ enter[6]=()=>{
 $('#lastBtn').addEventListener('click',e=>birdNav(7,e.currentTarget));
 
 // ===== TAHAP 7: Grand Finale + kembang api emas 3D =====
-const h7=$('#h7');splitGold(h7,['Selamat Ulang Tahun','Sayangkuh Tercinta']);$('#sub7').textContent=MSG7;
+const h7=$('#h7');splitGold(h7,['Selamat Ulang Taun','Salwa Trie Hartati']);$('#sub7').textContent=MSG7;
 const FN=1400,fp=new Float32Array(FN*3),fc=new Float32Array(FN*3),fv=new Float32Array(FN*3),fb=new Float32Array(FN*3),fl=new Float32Array(FN);
 const fg=new THREE.BufferGeometry();fg.setAttribute('position',new THREE.BufferAttribute(fp,3));const fa=new Float32Array(FN);fg.setAttribute('aC',new THREE.BufferAttribute(fc,3));fg.setAttribute('aA',new THREE.BufferAttribute(fa,1));
 const fU={map:{value:tex},k:{value:1}},fmat=new THREE.ShaderMaterial({uniforms:fU,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,
